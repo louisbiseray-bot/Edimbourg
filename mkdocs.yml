@@ -5,6 +5,8 @@ site_url: https://louisbiseray-bot.github.io/Edimbourg/
 
 docs_dir: docs
 site_dir: site
+draft_docs: |
+  Schéma/**
 
 theme:
   name: material

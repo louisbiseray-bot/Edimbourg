@@ -14,7 +14,6 @@ Elle couvre notamment :
 - la mise en place des services
 - l’exploitation et l’administration des solutions
 - la cybersécurité et le filtrage des accès
-- les schémas et les éléments visuels du projet
 
 ## Parcourir la documentation
 
@@ -24,7 +23,6 @@ Utilisez le menu de navigation pour accéder aux différentes rubriques du proje
 - **Services** : déploiement et configuration des services proposés
 - **Exploitation Services** : procédures d’exploitation et d’administration
 - **Cybersecuriter** : mesures de sécurisation et protection des accès
-- **Schéma** : représentations techniques de l’infrastructure
 - **Image** : ressources graphiques utilisées dans la documentation
 
 ## Auteurs
