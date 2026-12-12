@@ -7,6 +7,7 @@ docs_dir: docs
 site_dir: site
 draft_docs: |
   Schéma/**
+  Sécurisation des accès par Filtrage, VLAN, Routage Inter-vlan et ACL.md
 
 theme:
   name: material
