@@ -5,6 +5,65 @@ site_url: https://louisbiseray-bot.github.io/Edimbourg/
 
 docs_dir: docs
 site_dir: site
+draft_docs: |
+  Schéma/**
+  Sécurisation des accès par Filtrage, VLAN, Routage Inter-vlan et ACL.md
+
+nav:
+  - Accueil: index.md
+  - Réseaux - Systèmes:
+      - Plan d'adressage - CUB: Réseaux - Systèmes/Plan d'adressage - CUB.md
+      - Situation 1:
+          - Déploiement d'une VM Windows Core: Réseaux - Systèmes/Situation 1/Déploiement d'une VM Windows Core.md
+          - Préparation de la maquette: Réseaux - Systèmes/Situation 1/Préparation de la maquette.md
+      - Situation 2:
+          - Déploiement Windows Admin Center: Réseaux - Systèmes/Situation 2/Déploiement Windows Admin Center.md
+          - Préparation WAC virtuel: Réseaux - Systèmes/Situation 2/Préparation WAC virtuel.md
+      - Situation 3:
+          - Mise en place de GIT: Réseaux - Systèmes/Situation 3/Mise en place de GIT.md
+      - Situation 5:
+          - Active Directory: Réseaux - Systèmes/Situation 5/AD.md
+      - Situation 6:
+          - Création de ressources dans l'AD: Réseaux - Systèmes/Situation 6/Création de ressources dans l'AD.md
+          - Méthode AGDLP: Réseaux - Systèmes/Situation 6/Méthode AGDLP.md
+          - Permissions et droits NTFS: Réseaux - Systèmes/Situation 6/Permissions et droit NTFS.md
+          - Poste du domaine: Réseaux - Systèmes/Situation 6/Poste du domaine.MD
+      - Tables:
+          - NAT: Réseaux - Systèmes/Table NAT - CUB.md
+          - Routage: Réseaux - Systèmes/Table de Routage - CUB.md
+          - Translation: Réseaux - Systèmes/Table de Translation - CUB.md
+  - Services:
+      - DNS maître: Services/Mise en place DNS maitre.md
+      - Machine Debian 13: Services/Mise en place d'une machine Debian 13 servant de modèle.md
+      - TLS et HTTPS: Services/TLS et Protocole HTTPS.md
+  - Exploitation Services:
+      - Situation 1:
+          - Déploiement d'un serveur DNS récursif: Exploitation Services/Situation 1/Déploiement d'un Serveur DNS récursif.md
+          - Serveur maître faisant autorité: Exploitation Services/Situation 1/Serveur Maitre faisant autoriter.md
+      - Situation 2:
+          - Mise en place de WordPress: Exploitation Services/Situation 2/Mise en place de Wordpress.md
+      - Situation 3:
+          - Attaque par ARP Poisoning: Exploitation Services/Situation 3/Attaque par ARP Poisoning.md
+          - Migration vers HTTPS: Exploitation Services/Situation 3/Migration vers https.md
+      - Situation 4:
+          - Paramétrage et sécurisation DHCP: Exploitation Services/Situation 4/Paramétrage et Sécurisation DHCP.md
+  - Cybersécurité:
+      - Situation 1:
+          - Phase d'analyse préalable: Cybersecuriter/Situation 1/Phase d'analyse Préalable.md
+      - Situation 2:
+          - Paramétrage d'un pare-feu StormShield: Cybersecuriter/Situation 2/Premier paramétrage d'un Pare-Feu StormShield.md
+      - Situation 3:
+          - Configuration StormShield: Cybersecuriter/Situation 3/Configuration Stormshield.md
+      - Situation 4:
+          - Guacamole Apache: Cybersecuriter/Situation 4/Guacamole Apache.md
+          - Mise en place d'un bastion: Cybersecuriter/Situation 4/Mise en place d'un bastion.md
+      - Situation 5:
+          - Filtrage protocolaire: Cybersecuriter/Situation 5/Filtrage Protocolaire.md
+          - Recette du filtrage protocolaire: Cybersecuriter/Situation 5/Recette Filtrage Protocolaire.md
+      - Situation 6:
+          - Filtrage URL: Cybersecuriter/Situtation 6/Filtrage URL.md
+          - Généralités sur le proxy HTTP: Cybersecuriter/Situtation 6/Généralitées Proxy http.md
+          - Mise en place du proxy HTTPS: Cybersecuriter/Situtation 6/Mise en place Proxy HTTPS.md
 
 theme:
   name: material
