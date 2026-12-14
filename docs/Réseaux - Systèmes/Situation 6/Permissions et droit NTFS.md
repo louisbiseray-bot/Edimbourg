@@ -20,7 +20,6 @@ La règle fondamentale d'administration à retenir : lorsqu'une ressource est at
 | **Granularité** | Faible : **Lecture (Read)**, **Modification (Change)**, **Contrôle total (Full Control)** | Élevée : 6 niveaux standards + permissions avancées (spéciales) |
 | **Cible possible** | Dossiers partagés uniquement | Dossiers **et** fichiers individuels |
 | **Persistance lors d'un déplacement** | Liée au partage défini sur le chemin source | Conservée si déplacement **sur le même volume** ; héritée de la destination si déplacement **vers un autre volume** |
-| **Interaction avec ABE** *(Access-Based Enumeration)* | Non (ABE s'appuie sur NTFS) | Oui : masque les dossiers/fichiers sans droit de lecture/liste |
 
 ### Règle de calcul de l'accès effectif (Effective Access)
 
