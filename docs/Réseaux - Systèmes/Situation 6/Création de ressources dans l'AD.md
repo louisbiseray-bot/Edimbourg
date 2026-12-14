@@ -88,3 +88,5 @@ Pour vérifier que les utilisateurs ont bien été ajouté aux groupes, nous pou
 Get-ADGroupMember -Identity "G_Direction"
 Get-ADGroupMember -Identity "G_Infrasys"
 ```
+
+Une fois toutes les étapes respecter et les utilisateurs créer dans les bons groupes alors notre AD est prét.
