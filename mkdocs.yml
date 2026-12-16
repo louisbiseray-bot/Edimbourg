@@ -28,6 +28,8 @@ nav:
           - Méthode AGDLP: Réseaux - Systèmes/Situation 6/Méthode AGDLP.md
           - Permissions et droits NTFS: Réseaux - Systèmes/Situation 6/Permissions et droit NTFS.md
           - Poste du domaine: Réseaux - Systèmes/Situation 6/Poste du domaine.MD
+      - Situation 7:
+          - Déploiement GPO: Réseaux - Systèmes/Situation 7/Déploiement GPO.md
       - Tables:
           - NAT: Réseaux - Systèmes/Table NAT - CUB.md
           - Routage: Réseaux - Systèmes/Table de Routage - CUB.md
